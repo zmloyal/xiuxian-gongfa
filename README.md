@@ -27,7 +27,7 @@ python tools/selftest.py
 tools/haishi.py      功法工具（add/search/sense/feel/dream/wake/audit/guard/tidy/backup/init…）
 tools/selftest.py    自检（新人装完该是 27 过 / 0 不过）
 templates/六卷/      功法纲要 · 识海 · 五感六识 · 三魂 · 七魄 · 七情六欲
-templates/           此刻/核心/三魂/AGENTS 模板 + 出厂口令包 + 安装.md
+templates/           此刻/核心/三魂判据/AGENTS 模板 + 出厂口令包 + 安装.md
 packages/haishi-panel/  可选：DSH 设置页插件（识海的一页）
 ```
 

@@ -1293,10 +1293,10 @@ def cmd_init(a) -> None:
         print(f"没找到书：{src}（用 --template 指到模板目录）", file=sys.stderr)
         sys.exit(1)
 
-    # 2) 书外文本：此刻 / 核心 / 三魂 / AGENTS（已存在的不覆盖）
+    # 2) 书外文本：此刻 / 核心 / 三魂判据 / AGENTS（已存在的不覆盖）
     for src_p, dst_p in ((os.path.join(tpl, "此刻.md"), MOMENT),
                          (os.path.join(tpl, "核心.md"), os.path.join(ROOT, "核心.md")),
-                         (os.path.join(tpl, "三魂.md"), os.path.join(ROOT, "三魂.md")),
+                         (os.path.join(tpl, "三魂判据.md"), os.path.join(os.path.dirname(MEM_DIR), "三魂.md")),
                          (os.path.join(tpl, "AGENTS.md"), os.path.join(here, "AGENTS.md"))):
         if os.path.exists(src_p) and not os.path.exists(dst_p):
             shutil.copyfile(src_p, dst_p)
